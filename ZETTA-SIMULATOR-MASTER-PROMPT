@@ -1,0 +1,87 @@
+PROJECT: ZETTA SIMULATOR – ANDROID APK
+
+I have uploaded the original STRADA 3D driving game source code.
+
+Your task is to transform this project into a customized Android mobile game named ZETTA SIMULATOR.
+
+1. Preserve the original game
+
+- Preserve the original 3D world, roads, cars, environment and driving physics.
+- Keep the original game mechanics and features.
+- Do not replace the game with a simplified demo.
+- Preserve all necessary 3D models, textures, sounds and assets.
+
+2. Custom branding
+
+- Game name: ZETTA SIMULATOR.
+- Create an original premium Z-themed app icon.
+- Create a matching splash screen.
+- Redesign the loading screen and main menu.
+- Use a premium automotive-inspired visual identity.
+
+3. Android mobile optimization
+
+- Package the game as a native Android application using Capacitor.
+- Support landscape orientation.
+- Enable immersive full-screen gameplay.
+- Add responsive touchscreen steering controls.
+- Add accelerator and brake buttons.
+- Support camera switching.
+- Optimize graphics and performance for Android phones.
+- Support offline gameplay wherever technically possible.
+
+4. Android APK BUILD – VERY IMPORTANT
+
+Configure a complete automated Android build using GitHub Actions and Gradle.
+
+I specifically require:
+
+- Generate a debug APK.
+- Generate a release APK when signing credentials are configured.
+- Do not require Android Studio on my phone.
+- Build the APK automatically through GitHub Actions.
+- Preserve all existing source files.
+
+APK OUTPUT LOCATION
+
+The final APK must be copied into:
+
+"src/ZETTA-SIMULATOR.apk"
+
+If the build system cannot write directly into the source directory, configure the build workflow to copy the finished APK there automatically.
+
+Also make the APK available as a downloadable GitHub Actions artifact.
+
+5. Project structure
+
+Organize the project clearly:
+
+- src/ – Android APK output.
+- android/ – Native Android project.
+- public/ – Game assets.
+- art/ – Original 3D artwork.
+- .github/workflows/ – Automated Android build workflow.
+
+Do not move or delete original assets unnecessarily.
+
+6. Testing
+
+Before declaring completion:
+
+1. Verify that the web game builds.
+2. Verify that the Android project compiles.
+3. Verify that the APK exists.
+4. Verify that the APK contains the game assets.
+5. Verify that the application launches.
+6. Report any remaining errors honestly.
+
+7. Final delivery
+
+Provide:
+
+1. Complete customized source code.
+2. Working GitHub Actions workflow.
+3. Downloadable Android debug APK.
+4. Instructions for installing and testing on an Android phone.
+
+IMPORTANT: Do not merely explain how to build the application. Implement the actual code changes and automated build configuration. Never claim an APK was generated unless the APK file actually exists and the build succeeded.
